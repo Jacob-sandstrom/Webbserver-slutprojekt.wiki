@@ -6,7 +6,7 @@ Ett forum där man kan lägga upp frågor som andra inloggade användare kan sva
 
 ### generell
 * 
-* **visa** posts, kommentarer och _röster_
+* **visa** *posts*, kommentarer och _röster_
 * **sortera** posts efter _röster_, _uppladdningsdatum_, ...
 
 
