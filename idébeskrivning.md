@@ -22,6 +22,5 @@ Ett forum där man kan lägga upp frågor som andra inloggade användare kan sva
 ### Admin
 * **radera** posts/kommentarer
 * **radera** användare 
-* **fästa** posts på toppen av sidan
 
 
